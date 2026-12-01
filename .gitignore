@@ -1,0 +1,16 @@
+# Node
+node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data: the Kaggle dataset is not redistributed here
+data/
+*.zip
+
+# macOS
+.DS_Store

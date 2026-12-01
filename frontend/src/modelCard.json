@@ -1,0 +1,24 @@
+{
+  "backbone": "mobilenet_v2",
+  "input": 224,
+  "dataset": "140k real and fake faces (Kaggle: xhlulu)",
+  "validation": {
+    "accuracy": 0.95,
+    "roc_auc": 0.987136,
+    "f1_real": 0.9516441005802708,
+    "f1_fake": 0.94824016563147,
+    "n": 500
+  },
+  "holdout": {
+    "accuracy": 0.929,
+    "roc_auc": 0.9830279999999999,
+    "f1_real": 0.9305962854349951,
+    "f1_fake": 0.9273285568065507,
+    "n": 1000
+  },
+  "training": {
+    "images": 5000,
+    "per_class": 2500,
+    "epochs": 3
+  }
+}

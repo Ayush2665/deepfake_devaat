@@ -1,0 +1,86 @@
+.top {
+  margin-bottom: 2rem;
+}
+
+.back {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.back:hover {
+  color: var(--accent-real);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 2.5rem 3rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.sliderBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.slider {
+  width: 100%;
+  max-width: 320px;
+  accent-color: var(--accent-fake);
+}
+
+.error {
+  margin: 0;
+  color: var(--accent-fake);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.modelBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.modelName {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.modelNote {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}

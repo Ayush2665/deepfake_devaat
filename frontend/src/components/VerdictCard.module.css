@@ -1,0 +1,90 @@
+.card {
+  border: 1px solid var(--border);
+  padding: 1.5rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: rgba(240, 237, 232, 0.03);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.card.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.real {
+  border-color: rgba(133, 183, 235, 0.35);
+}
+
+.fake {
+  border-color: rgba(226, 75, 74, 0.4);
+}
+
+.verdictRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.verdict {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 2.25rem;
+  letter-spacing: 0.04em;
+}
+
+.real .verdict {
+  color: var(--accent-real);
+}
+
+.fake .verdict {
+  color: var(--accent-fake);
+}
+
+.confBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.confHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.barTrack {
+  height: 6px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.barFill[data-tone="real"] {
+  background: linear-gradient(90deg, var(--accent-real), #b8d4f0);
+}
+
+.barFill[data-tone="fake"] {
+  background: linear-gradient(90deg, var(--accent-fake), #ff8a65);
+}
+
+.badge {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.roc {
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+}

@@ -1,0 +1,59 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.zone {
+  position: relative;
+  min-height: 220px;
+  border: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.zone:hover:not([aria-disabled="true"]) {
+  border-color: var(--muted);
+  background: rgba(240, 237, 232, 0.02);
+}
+
+.zone[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preview {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+}
+
+.placeholder {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--muted);
+}
+
+.placeholder p {
+  margin: 0;
+}
+
+.hint {
+  margin-top: 0.5rem !important;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
